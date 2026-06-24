@@ -1,0 +1,6 @@
+{
+  "name": "B1 Pay",
+  "description": "Plataforma de infraestrutura de pagamentos e split — Backoffice e Aplicativo do Cliente",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
